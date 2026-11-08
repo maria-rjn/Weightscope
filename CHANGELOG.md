@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- List WeightScope under the Machine Learning, AI and Education Marketplace categories, and add search keywords for model diffs, viewers, llama.cpp, LoRA and fine-tuning.
+
 ## 0.6.0
 
 - Explain every part of the inspector in place. Each section has a **?** button that opens a short explanation: what it shows, how to read it, and how its numbers are computed and where they stop being reliable. Open explanations stay open while maps and drawers redraw.
