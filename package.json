@@ -18,24 +18,41 @@
     "vscode": "^1.90.0"
   },
   "categories": [
-    "Visualization",
+    "Machine Learning",
+    "AI",
     "Data Science",
-    "Other"
+    "Visualization",
+    "Education"
   ],
   "keywords": [
     "safetensors",
-    "sharded",
-    "huggingface",
-    "checkpoint",
     "gguf",
     "onnx",
     "pytorch",
     "ollama",
+    "huggingface",
+    "llama.cpp",
+    "llm",
+    "checkpoint",
+    "sharded",
     "tensor",
     "weights",
-    "llm",
     "quantization",
-    "model viewer"
+    "model viewer",
+    "model inspector",
+    "tensor viewer",
+    "safetensors viewer",
+    "gguf viewer",
+    "model diff",
+    "weight diff",
+    "checkpoint comparison",
+    "fine-tuning",
+    "lora",
+    "interpretability",
+    "transformer",
+    "neural network",
+    "deep learning",
+    "machine learning"
   ],
   "main": "./src/extension.js",
   "extensionKind": [
